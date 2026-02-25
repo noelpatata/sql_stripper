@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Insert Compare Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="input-section">
+        <h3>Add Query to Compare</h3>
+        <textarea id="sqlInput" placeholder="Paste your INSERT statement here..."></textarea>
+        <div class="controls">
+            <button class="btn-add" onclick="processSQL()">Add to Comparison →</button>
+            <button class="btn-clear" onclick="clearAll()">Clear Board</button>
+        </div>
+    </div>
+
+    <div id="stackContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
